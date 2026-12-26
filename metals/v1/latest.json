@@ -1,0 +1,22 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/forge-arcana/kod-data@main/schema/metals.schema.json",
+  "dataset": "metals",
+  "base": "USD",
+  "unit": "troy_ounce",
+  "date": "2026-12-25",
+  "updated": "2026-12-26T17:19:23.762Z",
+  "sources": [
+    "swissquote"
+  ],
+  "sourcesMeta": {
+    "swissquote": {
+      "date": "2026-12-25"
+    }
+  },
+  "prices": {
+    "XAU": 3636.395,
+    "XAG": 42.5735,
+    "XPT": 1387.4,
+    "XPD": 936.875
+  }
+}

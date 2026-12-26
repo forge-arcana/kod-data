@@ -1,0 +1,31 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/forge-arcana/kod-data@main/schema/rates.schema.json",
+  "dataset": "rates",
+  "date": "2026-12-23",
+  "updated": "2026-12-26T17:19:27.969Z",
+  "sources": [
+    "nyfed",
+    "ecb"
+  ],
+  "sourcesMeta": {
+    "nyfed": {
+      "date": "2026-12-23"
+    },
+    "ecb": {
+      "date": "2026-12-23"
+    }
+  },
+  "reference": {
+    "SOFR": {
+      "percent": 4.19,
+      "date": "2026-12-23",
+      "source": "nyfed"
+    },
+    "ESTR": {
+      "percent": 2.697,
+      "date": "2026-12-23",
+      "source": "ecb"
+    }
+  },
+  "policy": {}
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/forge-arcana/kod-data@main/schema/yields.schema.json",
+  "dataset": "yields",
+  "base": "USD",
+  "date": "2026-12-24",
+  "updated": "2026-12-26T17:19:28.112Z",
+  "sources": [
+    "us-treasury"
+  ],
+  "sourcesMeta": {
+    "us-treasury": {
+      "date": "2026-12-24"
+    }
+  },
+  "curves": {
+    "US": {
+      "unit": "percent",
+      "tenors": {
+        "1M": 4.35,
+        "1.5M": 4.44,
+        "2M": 4.48,
+        "3M": 4.46,
+        "4M": 4.57,
+        "6M": 4.66,
+        "1Y": 4.77,
+        "2Y": 4.85,
+        "3Y": 4.85,
+        "5Y": 4.86,
+        "7Y": 4.93,
+        "10Y": 5.04,
+        "20Y": 5.46,
+        "30Y": 5.43
+      }
+    }
+  }
+}
