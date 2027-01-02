@@ -1,0 +1,1766 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/forge-arcana/kod-data@main/schema/econ.schema.json",
+  "dataset": "econ",
+  "base": "USD",
+  "unit": "multiplier",
+  "date": "2026-12-16",
+  "updated": "2026-12-17T17:40:19.161Z",
+  "reference": "US",
+  "multiplierFloor": 0.05,
+  "incomeGroups": [
+    "Low income",
+    "Lower middle income",
+    "Upper middle income",
+    "High income"
+  ],
+  "sources": [
+    "worldbank-income",
+    "worldbank-gni"
+  ],
+  "sourcesMeta": {
+    "worldbank-income": {
+      "date": "2026-12-16"
+    },
+    "worldbank-gni": {
+      "date": "2026-12-16"
+    }
+  },
+  "countries": {
+    "AD": {
+      "name": "Andorra",
+      "multiplier": 0.8784,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 78960,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "AE": {
+      "name": "United Arab Emirates",
+      "multiplier": 0.995,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 89440,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "AF": {
+      "name": "Afghanistan",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 2250,
+      "dataYear": 2024,
+      "basis": "gni_ppp"
+    },
+    "AG": {
+      "name": "Antigua and Barbuda",
+      "multiplier": 0.375,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 33710,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "AL": {
+      "name": "Albania",
+      "multiplier": 0.313,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 28140,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "AM": {
+      "name": "Armenia",
+      "multiplier": 0.2657,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 23880,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "AO": {
+      "name": "Angola",
+      "multiplier": 0.1095,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 9840,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "AR": {
+      "name": "Argentina",
+      "multiplier": 0.355,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 31910,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "AS": {
+      "name": "American Samoa",
+      "multiplier": 0.662,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": null,
+      "dataYear": null,
+      "basis": "income_group"
+    },
+    "AT": {
+      "name": "Austria",
+      "multiplier": 0.8607,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 77370,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "AU": {
+      "name": "Australia",
+      "multiplier": 0.7808,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 70190,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "AW": {
+      "name": "Aruba",
+      "multiplier": 0.5833,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 52430,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "multiplier": 0.2836,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 25490,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BA": {
+      "name": "Bosnia and Herzegovina",
+      "multiplier": 0.2928,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 26320,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BB": {
+      "name": "Barbados",
+      "multiplier": 0.2776,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 24950,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BD": {
+      "name": "Bangladesh",
+      "multiplier": 0.1191,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 10710,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BE": {
+      "name": "Belgium",
+      "multiplier": 0.8438,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 75850,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BF": {
+      "name": "Burkina Faso",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 2890,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BG": {
+      "name": "Bulgaria",
+      "multiplier": 0.4657,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 41860,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BH": {
+      "name": "Bahrain",
+      "multiplier": 0.7273,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 65380,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BI": {
+      "name": "Burundi",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 1250,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BJ": {
+      "name": "Benin",
+      "multiplier": 0.06263,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 5630,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BM": {
+      "name": "Bermuda",
+      "multiplier": 1.417,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 127360,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BN": {
+      "name": "Brunei Darussalam",
+      "multiplier": 1.065,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 95730,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BO": {
+      "name": "Bolivia",
+      "multiplier": 0.1394,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 12530,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BR": {
+      "name": "Brazil",
+      "multiplier": 0.2526,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 22710,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BS": {
+      "name": "Bahamas, The",
+      "multiplier": 0.4963,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 44610,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BT": {
+      "name": "Bhutan",
+      "multiplier": 0.2093,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 18810,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BW": {
+      "name": "Botswana",
+      "multiplier": 0.2258,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 20300,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BY": {
+      "name": "Belarus",
+      "multiplier": 0.383,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 34430,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "BZ": {
+      "name": "Belize",
+      "multiplier": 0.1571,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 14120,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "CA": {
+      "name": "Canada",
+      "multiplier": 0.7335,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 65930,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "CD": {
+      "name": "Congo, Dem. Rep.",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 1850,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "CF": {
+      "name": "Central African Republic",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 2120,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "CG": {
+      "name": "Congo, Rep.",
+      "multiplier": 0.0722,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 6490,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "CH": {
+      "name": "Switzerland",
+      "multiplier": 1.099,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 98820,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "CI": {
+      "name": "Cote d'Ivoire",
+      "multiplier": 0.08622,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 7750,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "CL": {
+      "name": "Chile",
+      "multiplier": 0.3975,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 35730,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "CM": {
+      "name": "Cameroon",
+      "multiplier": 0.0633,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 5690,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "CN": {
+      "name": "China",
+      "multiplier": 0.3245,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 29170,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "CO": {
+      "name": "Colombia",
+      "multiplier": 0.2473,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 22230,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "CR": {
+      "name": "Costa Rica",
+      "multiplier": 0.3422,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 30760,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "CU": {
+      "name": "Cuba",
+      "multiplier": 0.2243,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": null,
+      "dataYear": null,
+      "basis": "income_group"
+    },
+    "CV": {
+      "name": "Cabo Verde",
+      "multiplier": 0.1336,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 12010,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "CW": {
+      "name": "Curacao",
+      "multiplier": 0.371,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 33350,
+      "dataYear": 2024,
+      "basis": "gni_ppp"
+    },
+    "CY": {
+      "name": "Cyprus",
+      "multiplier": 0.6466,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 58120,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "CZ": {
+      "name": "Czechia",
+      "multiplier": 0.6555,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 58920,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "DE": {
+      "name": "Germany",
+      "multiplier": 0.869,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 78110,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "DJ": {
+      "name": "Djibouti",
+      "multiplier": 0.09478,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 8520,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "DK": {
+      "name": "Denmark",
+      "multiplier": 0.9664,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 86870,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "DM": {
+      "name": "Dominica",
+      "multiplier": 0.248,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 22290,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "DO": {
+      "name": "Dominican Republic",
+      "multiplier": 0.3001,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 26980,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "DZ": {
+      "name": "Algeria",
+      "multiplier": 0.2029,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 18240,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "EC": {
+      "name": "Ecuador",
+      "multiplier": 0.1812,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 16290,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "EE": {
+      "name": "Estonia",
+      "multiplier": 0.5782,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 51970,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "EG": {
+      "name": "Egypt, Arab Rep.",
+      "multiplier": 0.215,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 19330,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "ER": {
+      "name": "Eritrea",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 1720,
+      "dataYear": 2011,
+      "basis": "gni_ppp"
+    },
+    "ES": {
+      "name": "Spain",
+      "multiplier": 0.6686,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 60100,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "ET": {
+      "name": "Ethiopia",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 3620,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "FI": {
+      "name": "Finland",
+      "multiplier": 0.7406,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 66570,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "FJ": {
+      "name": "Fiji",
+      "multiplier": 0.17,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 15280,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "FM": {
+      "name": "Micronesia, Fed. Sts.",
+      "multiplier": 0.05729,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 5150,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "FO": {
+      "name": "Faroe Islands",
+      "multiplier": 0.9821,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 88280,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "FR": {
+      "name": "France",
+      "multiplier": 0.724,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 65080,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "GA": {
+      "name": "Gabon",
+      "multiplier": 0.2434,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 21880,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "multiplier": 0.7113,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 63940,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "GD": {
+      "name": "Grenada",
+      "multiplier": 0.2294,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 20620,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "GE": {
+      "name": "Georgia",
+      "multiplier": 0.3086,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 27740,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "GH": {
+      "name": "Ghana",
+      "multiplier": 0.08989,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 8080,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "GI": {
+      "name": "Gibraltar",
+      "multiplier": 0.662,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": null,
+      "dataYear": null,
+      "basis": "income_group"
+    },
+    "GL": {
+      "name": "Greenland",
+      "multiplier": 0.448,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 40270,
+      "dataYear": 2007,
+      "basis": "gni_ppp"
+    },
+    "GM": {
+      "name": "Gambia, The",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 3710,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "GN": {
+      "name": "Guinea",
+      "multiplier": 0.08421,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 7570,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "GQ": {
+      "name": "Equatorial Guinea",
+      "multiplier": 0.1625,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 14610,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "GR": {
+      "name": "Greece",
+      "multiplier": 0.4977,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 44740,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "GT": {
+      "name": "Guatemala",
+      "multiplier": 0.1669,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 15000,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "GU": {
+      "name": "Guam",
+      "multiplier": 0.662,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": null,
+      "dataYear": null,
+      "basis": "income_group"
+    },
+    "GW": {
+      "name": "Guinea-Bissau",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 3310,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "GY": {
+      "name": "Guyana",
+      "multiplier": 0.8906,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 80060,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "HK": {
+      "name": "Hong Kong SAR, China",
+      "multiplier": 0.9858,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 88610,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "HN": {
+      "name": "Honduras",
+      "multiplier": 0.08088,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 7270,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "HR": {
+      "name": "Croatia",
+      "multiplier": 0.5525,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 49660,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "HT": {
+      "name": "Haiti",
+      "multiplier": 0.05,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 3140,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "HU": {
+      "name": "Hungary",
+      "multiplier": 0.5454,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 49030,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "ID": {
+      "name": "Indonesia",
+      "multiplier": 0.1912,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 17190,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "IE": {
+      "name": "Ireland",
+      "multiplier": 1.164,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 104590,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "IL": {
+      "name": "Israel",
+      "multiplier": 0.662,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 59510,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "IM": {
+      "name": "Isle of Man",
+      "multiplier": 0.662,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": null,
+      "dataYear": null,
+      "basis": "income_group"
+    },
+    "IN": {
+      "name": "India",
+      "multiplier": 0.1299,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 11680,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "IQ": {
+      "name": "Iraq",
+      "multiplier": 0.143,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 12850,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "IR": {
+      "name": "Iran, Islamic Rep.",
+      "multiplier": 0.2229,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 20040,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "IS": {
+      "name": "Iceland",
+      "multiplier": 0.9231,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 82980,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "IT": {
+      "name": "Italy",
+      "multiplier": 0.6992,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 62850,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "JG": {
+      "name": "Channel Islands",
+      "multiplier": 0.662,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": null,
+      "dataYear": null,
+      "basis": "income_group"
+    },
+    "JM": {
+      "name": "Jamaica",
+      "multiplier": 0.1466,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 13180,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "JO": {
+      "name": "Jordan",
+      "multiplier": 0.1384,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 12440,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "JP": {
+      "name": "Japan",
+      "multiplier": 0.6569,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 59050,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "KE": {
+      "name": "Kenya",
+      "multiplier": 0.07687,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 6910,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "KG": {
+      "name": "Kyrgyz Republic",
+      "multiplier": 0.1021,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 9180,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "KH": {
+      "name": "Cambodia",
+      "multiplier": 0.09334,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 8390,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "KI": {
+      "name": "Kiribati",
+      "multiplier": 0.06552,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 5890,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "KM": {
+      "name": "Comoros",
+      "multiplier": 0.05,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 4210,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "KN": {
+      "name": "St. Kitts and Nevis",
+      "multiplier": 0.403,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 36230,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "KP": {
+      "name": "Korea, Dem. People's Rep.",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": null,
+      "dataYear": null,
+      "basis": "income_group"
+    },
+    "KR": {
+      "name": "Korea, Rep.",
+      "multiplier": 0.7164,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 64400,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "KW": {
+      "name": "Kuwait",
+      "multiplier": 0.7124,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 64040,
+      "dataYear": 2024,
+      "basis": "gni_ppp"
+    },
+    "KY": {
+      "name": "Cayman Islands",
+      "multiplier": 0.8285,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 74470,
+      "dataYear": 2024,
+      "basis": "gni_ppp"
+    },
+    "KZ": {
+      "name": "Kazakhstan",
+      "multiplier": 0.4572,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 41100,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "LA": {
+      "name": "Lao PDR",
+      "multiplier": 0.1094,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 9830,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "LB": {
+      "name": "Lebanon",
+      "multiplier": 0.1322,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 11880,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "LC": {
+      "name": "St. Lucia",
+      "multiplier": 0.2912,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 26180,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "LI": {
+      "name": "Liechtenstein",
+      "multiplier": 0.662,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": null,
+      "dataYear": null,
+      "basis": "income_group"
+    },
+    "LK": {
+      "name": "Sri Lanka",
+      "multiplier": 0.1863,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 16750,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "LR": {
+      "name": "Liberia",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 1840,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "LS": {
+      "name": "Lesotho",
+      "multiplier": 0.05,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 3990,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "LT": {
+      "name": "Lithuania",
+      "multiplier": 0.6178,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 55530,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "LU": {
+      "name": "Luxembourg",
+      "multiplier": 1.179,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 106020,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "LV": {
+      "name": "Latvia",
+      "multiplier": 0.5144,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 46240,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "LY": {
+      "name": "Libya",
+      "multiplier": 0.1997,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 17950,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "MA": {
+      "name": "Morocco",
+      "multiplier": 0.1229,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 11050,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "MC": {
+      "name": "Monaco",
+      "multiplier": 0.662,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": null,
+      "dataYear": null,
+      "basis": "income_group"
+    },
+    "MD": {
+      "name": "Moldova",
+      "multiplier": 0.221,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 19870,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "ME": {
+      "name": "Montenegro",
+      "multiplier": 0.4018,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 36120,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "MF": {
+      "name": "St. Martin (French part)",
+      "multiplier": 0.662,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": null,
+      "dataYear": null,
+      "basis": "income_group"
+    },
+    "MG": {
+      "name": "Madagascar",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 1910,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "MH": {
+      "name": "Marshall Islands",
+      "multiplier": 0.1211,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 10890,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "MK": {
+      "name": "North Macedonia",
+      "multiplier": 0.3171,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 28500,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "ML": {
+      "name": "Mali",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 3400,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "MM": {
+      "name": "Myanmar",
+      "multiplier": 0.06552,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 5890,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "MN": {
+      "name": "Mongolia",
+      "multiplier": 0.2084,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 18730,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "MO": {
+      "name": "Macao SAR, China",
+      "multiplier": 1.524,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 137030,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "MP": {
+      "name": "Northern Mariana Islands",
+      "multiplier": 0.662,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": null,
+      "dataYear": null,
+      "basis": "income_group"
+    },
+    "MR": {
+      "name": "Mauritania",
+      "multiplier": 0.08399,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 7550,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "MT": {
+      "name": "Malta",
+      "multiplier": 0.7092,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 63750,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "MU": {
+      "name": "Mauritius",
+      "multiplier": 0.4362,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 39210,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "MV": {
+      "name": "Maldives",
+      "multiplier": 0.2868,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 25780,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "MW": {
+      "name": "Malawi",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 1880,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "MX": {
+      "name": "Mexico",
+      "multiplier": 0.2787,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 25050,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "MY": {
+      "name": "Malaysia",
+      "multiplier": 0.4467,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 40150,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "MZ": {
+      "name": "Mozambique",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 1560,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "NA": {
+      "name": "Namibia",
+      "multiplier": 0.1253,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 11260,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "NC": {
+      "name": "New Caledonia",
+      "multiplier": 0.662,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": null,
+      "dataYear": null,
+      "basis": "income_group"
+    },
+    "NE": {
+      "name": "Niger",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 2140,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "NG": {
+      "name": "Nigeria",
+      "multiplier": 0.1027,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 9230,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "NI": {
+      "name": "Nicaragua",
+      "multiplier": 0.09767,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 8780,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "NL": {
+      "name": "Netherlands",
+      "multiplier": 0.9486,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 85270,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "NO": {
+      "name": "Norway",
+      "multiplier": 1.198,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 107670,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "NP": {
+      "name": "Nepal",
+      "multiplier": 0.06953,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 6250,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "NR": {
+      "name": "Naoero",
+      "multiplier": 0.2247,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 20200,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "NZ": {
+      "name": "New Zealand",
+      "multiplier": 0.6205,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 55780,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "OM": {
+      "name": "Oman",
+      "multiplier": 0.4499,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 40440,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "PA": {
+      "name": "Panama",
+      "multiplier": 0.4635,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 41660,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "PE": {
+      "name": "Peru",
+      "multiplier": 0.195,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 17530,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "PF": {
+      "name": "French Polynesia",
+      "multiplier": 0.662,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": null,
+      "dataYear": null,
+      "basis": "income_group"
+    },
+    "PG": {
+      "name": "Papua New Guinea",
+      "multiplier": 0.05585,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 5020,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "PH": {
+      "name": "Philippines",
+      "multiplier": 0.1609,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 14460,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "PK": {
+      "name": "Pakistan",
+      "multiplier": 0.07164,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 6440,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "PL": {
+      "name": "Poland",
+      "multiplier": 0.585,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 52590,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "PR": {
+      "name": "Puerto Rico (US)",
+      "multiplier": 0.393,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 35330,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "PS": {
+      "name": "West Bank and Gaza",
+      "multiplier": 0.05907,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 5310,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "PT": {
+      "name": "Portugal",
+      "multiplier": 0.5505,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 49480,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "PW": {
+      "name": "Palau",
+      "multiplier": 0.2623,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 23580,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "PY": {
+      "name": "Paraguay",
+      "multiplier": 0.2157,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 19390,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "QA": {
+      "name": "Qatar",
+      "multiplier": 1.454,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 130700,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "RO": {
+      "name": "Romania",
+      "multiplier": 0.5546,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 49850,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "RS": {
+      "name": "Serbia",
+      "multiplier": 0.3599,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 32350,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "RU": {
+      "name": "Russian Federation",
+      "multiplier": 0.5476,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 49220,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "RW": {
+      "name": "Rwanda",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 4070,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "multiplier": 0.8285,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 74470,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "SB": {
+      "name": "Solomon Islands",
+      "multiplier": 0.05,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 2790,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "SC": {
+      "name": "Seychelles",
+      "multiplier": 0.3886,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 34930,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "SD": {
+      "name": "Sudan",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 2140,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "SE": {
+      "name": "Sweden",
+      "multiplier": 0.8569,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 77030,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "SG": {
+      "name": "Singapore",
+      "multiplier": 1.51,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 135750,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "SI": {
+      "name": "Slovenia",
+      "multiplier": 0.6561,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 58980,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "SK": {
+      "name": "Slovak Republic",
+      "multiplier": 0.5384,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 48400,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "SL": {
+      "name": "Sierra Leone",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 3690,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "SM": {
+      "name": "San Marino",
+      "multiplier": 0.8001,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 71920,
+      "dataYear": 2023,
+      "basis": "gni_ppp"
+    },
+    "SN": {
+      "name": "Senegal",
+      "multiplier": 0.06419,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 5770,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "SO": {
+      "name": "Somalia, Fed. Rep.",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 1690,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "SR": {
+      "name": "Suriname",
+      "multiplier": 0.238,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 21390,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "SS": {
+      "name": "South Sudan",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 1010,
+      "dataYear": 2015,
+      "basis": "gni_ppp"
+    },
+    "ST": {
+      "name": "Sao Tome and Principe",
+      "multiplier": 0.07698,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 6920,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "SV": {
+      "name": "El Salvador",
+      "multiplier": 0.1462,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 13140,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "SX": {
+      "name": "Sint Maarten (Dutch part)",
+      "multiplier": 0.607,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 54560,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "SY": {
+      "name": "Syrian Arab Republic",
+      "multiplier": 0.05462,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 4910,
+      "dataYear": 2022,
+      "basis": "gni_ppp"
+    },
+    "SZ": {
+      "name": "Eswatini",
+      "multiplier": 0.1294,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 11630,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "TC": {
+      "name": "Turks and Caicos Islands",
+      "multiplier": 0.4435,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 39870,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "TD": {
+      "name": "Chad",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 2800,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "TG": {
+      "name": "Togo",
+      "multiplier": 0.05,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 4090,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "TH": {
+      "name": "Thailand",
+      "multiplier": 0.284,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 25530,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "TJ": {
+      "name": "Tajikistan",
+      "multiplier": 0.09167,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 8240,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "TL": {
+      "name": "Timor-Leste",
+      "multiplier": 0.06096,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 5480,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "TM": {
+      "name": "Turkmenistan",
+      "multiplier": 0.254,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 22830,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "TN": {
+      "name": "Tunisia",
+      "multiplier": 0.1651,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 14840,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "TO": {
+      "name": "Tonga",
+      "multiplier": 0.1075,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 9660,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "TR": {
+      "name": "Turkiye",
+      "multiplier": 0.4982,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 44780,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "TT": {
+      "name": "Trinidad and Tobago",
+      "multiplier": 0.4037,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 36290,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "TV": {
+      "name": "Tuvalu",
+      "multiplier": 0.1074,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 9650,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "TZ": {
+      "name": "Tanzania",
+      "multiplier": 0.05,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 4370,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "UA": {
+      "name": "Ukraine",
+      "multiplier": 0.2093,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 18810,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "UG": {
+      "name": "Uganda",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 3410,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "US": {
+      "name": "United States",
+      "multiplier": 1,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 89890,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "UY": {
+      "name": "Uruguay",
+      "multiplier": 0.4015,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": 36090,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "UZ": {
+      "name": "Uzbekistan",
+      "multiplier": 0.174,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 15640,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "VC": {
+      "name": "St. Vincent and the Grenadines",
+      "multiplier": 0.2465,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 22160,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "VE": {
+      "name": "Venezuela, RB",
+      "multiplier": 0.2318,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 20840,
+      "dataYear": 2011,
+      "basis": "gni_ppp"
+    },
+    "VG": {
+      "name": "British Virgin Islands",
+      "multiplier": 0.662,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": null,
+      "dataYear": null,
+      "basis": "income_group"
+    },
+    "VI": {
+      "name": "Virgin Islands (U.S.)",
+      "multiplier": 0.662,
+      "incomeGroup": "High income",
+      "gniPerCapitaPppUsd": null,
+      "dataYear": null,
+      "basis": "income_group"
+    },
+    "VN": {
+      "name": "Viet Nam",
+      "multiplier": 0.1956,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 17580,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "VU": {
+      "name": "Vanuatu",
+      "multiplier": 0.05551,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 4990,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "WS": {
+      "name": "Samoa",
+      "multiplier": 0.1035,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 9300,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "XK": {
+      "name": "Kosovo",
+      "multiplier": 0.2183,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 19620,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "YE": {
+      "name": "Yemen, Rep.",
+      "multiplier": 0.05,
+      "incomeGroup": "Low income",
+      "gniPerCapitaPppUsd": 3020,
+      "dataYear": 2013,
+      "basis": "gni_ppp"
+    },
+    "ZA": {
+      "name": "South Africa",
+      "multiplier": 0.1807,
+      "incomeGroup": "Upper middle income",
+      "gniPerCapitaPppUsd": 16240,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "ZM": {
+      "name": "Zambia",
+      "multiplier": 0.05,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 4020,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    },
+    "ZW": {
+      "name": "Zimbabwe",
+      "multiplier": 0.07142,
+      "incomeGroup": "Lower middle income",
+      "gniPerCapitaPppUsd": 6420,
+      "dataYear": 2025,
+      "basis": "gni_ppp"
+    }
+  }
+}

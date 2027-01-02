@@ -1,0 +1,136 @@
+{
+  "updated": "2027-01-02T17:53:55.747Z",
+  "today": "2027-01-02",
+  "domains": [
+    {
+      "id": "fx",
+      "date": "2026-12-31",
+      "ageDays": 2,
+      "fresh": true,
+      "buildFailed": false,
+      "lastBuilt": "2027-01-02",
+      "sources": [
+        {
+          "id": "un",
+          "role": "primary",
+          "lastDate": "2026-12-31",
+          "ageDays": 2,
+          "fresh": true
+        },
+        {
+          "id": "ecb",
+          "role": "tertiary",
+          "lastDate": "2026-12-31",
+          "ageDays": 2,
+          "fresh": true
+        },
+        {
+          "id": "swissquote",
+          "role": "derived",
+          "lastDate": "2027-01-01",
+          "ageDays": 1,
+          "fresh": true
+        }
+      ]
+    },
+    {
+      "id": "metals",
+      "date": "2027-01-01",
+      "ageDays": 1,
+      "fresh": true,
+      "buildFailed": false,
+      "lastBuilt": "2027-01-02",
+      "sources": [
+        {
+          "id": "swissquote",
+          "role": "primary",
+          "lastDate": "2027-01-01",
+          "ageDays": 1,
+          "fresh": true
+        }
+      ]
+    },
+    {
+      "id": "crypto",
+      "date": "2027-01-02",
+      "ageDays": 0,
+      "fresh": true,
+      "buildFailed": false,
+      "lastBuilt": "2027-01-02",
+      "sources": [
+        {
+          "id": "coingecko",
+          "role": "primary",
+          "lastDate": "2027-01-02",
+          "ageDays": 0,
+          "fresh": true
+        }
+      ]
+    },
+    {
+      "id": "rates",
+      "date": "2026-12-30",
+      "ageDays": 3,
+      "fresh": true,
+      "buildFailed": false,
+      "lastBuilt": "2027-01-02",
+      "sources": [
+        {
+          "id": "nyfed",
+          "role": "primary",
+          "lastDate": "2026-12-30",
+          "ageDays": 3,
+          "fresh": true
+        },
+        {
+          "id": "ecb",
+          "role": "secondary",
+          "lastDate": "2026-12-30",
+          "ageDays": 3,
+          "fresh": true
+        }
+      ]
+    },
+    {
+      "id": "yields",
+      "date": "2026-12-31",
+      "ageDays": 2,
+      "fresh": true,
+      "buildFailed": false,
+      "lastBuilt": "2027-01-02",
+      "sources": [
+        {
+          "id": "us-treasury",
+          "role": "primary",
+          "lastDate": "2026-12-31",
+          "ageDays": 2,
+          "fresh": true
+        }
+      ]
+    },
+    {
+      "id": "econ",
+      "date": "2026-12-16",
+      "ageDays": 17,
+      "fresh": true,
+      "buildFailed": false,
+      "lastBuilt": "2027-01-02",
+      "sources": [
+        {
+          "id": "worldbank-income",
+          "role": "primary",
+          "lastDate": "2026-12-16",
+          "ageDays": 17,
+          "fresh": true
+        },
+        {
+          "id": "worldbank-gni",
+          "role": "primary",
+          "lastDate": "2026-12-16",
+          "ageDays": 17,
+          "fresh": true
+        }
+      ]
+    }
+  ]
+}
